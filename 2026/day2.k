@@ -1,4 +1,4 @@
 I:*0:"day2.txt"
 s:6,1+!5
 c:+/s@6!-':
-c'("roygbv"?I;1_*|(#*:){(x[0]_w;x[1],x[0]@w:*>s@6!x[0]-*|x 1)}/"roygbv"?(I;,"r"))
+c'("roygbv"?I;"roygbv"?I@<|[m:,/|0 1_"roygbv"]?I)
