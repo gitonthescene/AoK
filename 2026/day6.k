@@ -23,12 +23,5 @@ n:,/({x^x^y}/'A[A C])^'C                                       / one step toward
 
 known:1 2 3!(47 30;29 59;56 35)
 
-tri:{@/1<:\?,/+'(s;|s:!x+1)*/:3(-1 1*|:)\1 1} / points equidistant from the origin in the taxicab metric
-
-int:{sz:*'&'![x]=\:*'{(~^![x]?)#y 1}[x]'ts:{(x 1;?,/[A x 1]^x 0)}\(!0; y);(sz;{x^x^y}/+'.[x]++'tri'sz)}
-
-nudge:{(d;p):int[y;n:A[x]z];$[1=#p;p:#*|(d;p):int[k1:(y,,[n]!p)_x;2026];(p;k1):(0N;y);];(p;k1;d)}
-
-(d;p):int[k:known;2026]
-(;k;):(1<*:){close:*![x 1]@&=/1&/\x 2;@/1(*<*:')\r:nudge[close;x 1]'!4}/(#p;k;d)
-`0:","/$**|int[k;2026]
+sq:{,/1(&2=#'=,/A@)\A[x]}
+`0:","/$*{x^x^y}/{+x+{+?,/|:'\,/(-:\x),/:\:(-[x]+!1+x*2)}y}'[.known;{-1+#(~#&2026=*|:){(,/x;?[,/sq'x 1]^,/x)}\(!0;x)}'1 2 3]
